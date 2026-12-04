@@ -1,0 +1,12 @@
+{
+  "name": "youtube-studio-skills",
+  "description": "Skills to plan, write, check and measure YouTube videos for any niche.",
+  "owner": { "name": "youtube-studio-skills authors" },
+  "plugins": [
+    {
+      "name": "youtube-studio",
+      "source": "./",
+      "description": "Plan, research, write, check and measure YouTube videos for any niche."
+    }
+  ]
+}

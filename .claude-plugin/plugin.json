@@ -1,0 +1,7 @@
+{
+  "name": "youtube-studio",
+  "version": "0.1.0",
+  "description": "Plan, research, write, check and measure YouTube videos for any niche. Does not make or upload videos.",
+  "author": { "name": "youtube-studio-skills authors" },
+  "license": "MIT"
+}

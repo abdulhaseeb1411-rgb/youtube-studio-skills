@@ -1,0 +1,5 @@
+.env
+__pycache__/
+test-workspaces/
+# the builder's own notes, not part of the kit
+PLAN.md
