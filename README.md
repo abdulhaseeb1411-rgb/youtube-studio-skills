@@ -128,10 +128,10 @@ On one Windows 11 PC with Python 3.12:
 
 - automated tests of the four scripts' logic, with made-up YouTube data and no key;
 - a walk-through from an empty folder, and each script skill copied out on its own;
-- `claude plugin validate`, and a plugin install from a local folder into a separate, empty setup
+- `claude plugin validate`, and a plugin install from a local folder and from GitHub into a separate, empty setup
   (Claude Code 2.1.335).
 
-**Not tested:** the real YouTube API with these scripts; installing from GitHub; the skills in real
+**Not tested:** the real YouTube API with these scripts; the skills in real
 conversations (most are written instructions that no test can run); Python 3.10 or 3.11; Mac,
 Linux or a clean computer; languages other than English.
 
